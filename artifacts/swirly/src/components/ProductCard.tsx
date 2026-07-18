@@ -13,15 +13,7 @@ type Product = {
   price: number;
   description: string;
   popular: boolean;
-};
-
-// Map IDs to specific image styles or categories for variety
-const getProductImage = (product: Product) => {
-  if (product.category === 'cones') return '/assets/gallery-1.jpg';
-  if (product.category === 'sundaes') return '/assets/gallery-2.jpg';
-  if (product.name.includes('Oreo')) return '/assets/gallery-3.jpg';
-  if (product.name.includes('Sprinkle')) return '/assets/gallery-4.jpg';
-  return '/assets/gallery-5.jpg'; // fallback
+  image: string;
 };
 
 export function ProductCard({ product }: { product: Product }) {
@@ -39,7 +31,7 @@ export function ProductCard({ product }: { product: Product }) {
     });
   };
 
-  const imgSrc = getProductImage(product);
+  const imgSrc = product.image;
 
   return (
     <>

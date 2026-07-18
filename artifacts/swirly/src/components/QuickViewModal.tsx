@@ -13,6 +13,7 @@ type Product = {
   price: number;
   description: string;
   popular: boolean;
+  image: string;
 };
 
 export function QuickViewModal({ 

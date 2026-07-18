@@ -17,20 +17,20 @@
     }
   ],
   "products": [
-    { "id": "c1", "category": "cones", "name": "Plain Cone", "price": 200, "description": "Classic soft serve in a crispy wafer cone", "popular": true },
-    { "id": "c2", "category": "cones", "name": "Nutty Cone", "price": 250, "description": "Soft serve topped with crunchy roasted nuts", "popular": true },
-    { "id": "c3", "category": "cones", "name": "Oreo Cone", "price": 250, "description": "Creamy swirl loaded with crushed Oreo crumbs", "popular": true },
-    { "id": "c4", "category": "cones", "name": "Lotus Cone", "price": 250, "description": "Premium swirl drizzled with Lotus Biscoff spread", "popular": false },
-    { "id": "c5", "category": "cones", "name": "Sprinkle Cone", "price": 250, "description": "Colorful rainbow sprinkles on every swirl", "popular": false },
-    { "id": "u1", "category": "cups", "name": "Plain Cup", "price": 200, "description": "Classic soft serve in a cup", "popular": true },
-    { "id": "u2", "category": "cups", "name": "Nutty Cup", "price": 250, "description": "Soft serve with crunchy roasted nut topping", "popular": false },
-    { "id": "u3", "category": "cups", "name": "Oreo Cup", "price": 250, "description": "Crushed Oreo cookies layered with soft serve", "popular": true },
-    { "id": "u4", "category": "cups", "name": "Brownie Cup", "price": 250, "description": "Rich brownie chunks meet creamy soft serve", "popular": true },
-    { "id": "u5", "category": "cups", "name": "Lotus Cup", "price": 250, "description": "Biscoff drizzle swirled through every scoop", "popular": false },
-    { "id": "u6", "category": "cups", "name": "Sprinkle Cup", "price": 250, "description": "A pop of rainbow sprinkles on creamy soft serve", "popular": false },
-    { "id": "u7", "category": "cups", "name": "Buttons Cup", "price": 250, "description": "Chocolate buttons on top of velvety soft serve", "popular": false },
-    { "id": "s1", "category": "sundaes", "name": "Caramel Sundae", "price": 350, "description": "Luscious caramel sauce drizzled over a towering swirl", "popular": true },
-    { "id": "s2", "category": "sundaes", "name": "Chocolate Sundae", "price": 350, "description": "Rich chocolate fudge meets premium soft serve", "popular": true },
-    { "id": "s3", "category": "sundaes", "name": "Strawberry Sundae", "price": 350, "description": "Sweet strawberry coulis cascading over creamy soft serve", "popular": false }
+    { "id": "c1", "category": "cones", "name": "Plain Cone", "price": 200, "description": "Classic soft serve in a crispy wafer cone", "popular": true, "image": "/assets/products/plain-cone.jpg" },
+    { "id": "c2", "category": "cones", "name": "Nutty Cone", "price": 250, "description": "Soft serve topped with crunchy roasted nuts", "popular": true, "image": "/assets/products/nutty-cone.jpg" },
+    { "id": "c3", "category": "cones", "name": "Oreo Cone", "price": 250, "description": "Creamy swirl loaded with crushed Oreo crumbs", "popular": true, "image": "/assets/products/oreo-cone.jpg" },
+    { "id": "c4", "category": "cones", "name": "Lotus Cone", "price": 250, "description": "Premium swirl drizzled with Lotus Biscoff spread", "popular": false, "image": "/assets/products/lotus-cone.jpg" },
+    { "id": "c5", "category": "cones", "name": "Sprinkle Cone", "price": 250, "description": "Colorful rainbow sprinkles on every swirl", "popular": false, "image": "/assets/products/sprinkle-cone.jpg" },
+    { "id": "u1", "category": "cups", "name": "Plain Cup", "price": 200, "description": "Classic soft serve in a cup", "popular": true, "image": "/assets/products/plain-cup.jpg" },
+    { "id": "u2", "category": "cups", "name": "Nutty Cup", "price": 250, "description": "Soft serve with crunchy roasted nut topping", "popular": false, "image": "/assets/products/nutty-cup.jpg" },
+    { "id": "u3", "category": "cups", "name": "Oreo Cup", "price": 250, "description": "Crushed Oreo cookies layered with soft serve", "popular": true, "image": "/assets/products/oreo-cup.jpg" },
+    { "id": "u4", "category": "cups", "name": "Brownie Cup", "price": 250, "description": "Rich brownie chunks meet creamy soft serve", "popular": true, "image": "/assets/products/brownie-cup.jpg" },
+    { "id": "u5", "category": "cups", "name": "Lotus Cup", "price": 250, "description": "Biscoff drizzle swirled through every scoop", "popular": false, "image": "/assets/products/lotus-cup.jpg" },
+    { "id": "u6", "category": "cups", "name": "Sprinkle Cup", "price": 250, "description": "A pop of rainbow sprinkles on creamy soft serve", "popular": false, "image": "/assets/products/sprinkle-cup.jpg" },
+    { "id": "u7", "category": "cups", "name": "Buttons Cup", "price": 250, "description": "Chocolate buttons on top of velvety soft serve", "popular": false, "image": "/assets/products/buttons-cup.jpg" },
+    { "id": "s1", "category": "sundaes", "name": "Caramel Sundae", "price": 350, "description": "Luscious caramel sauce drizzled over a towering swirl", "popular": true, "image": "/assets/products/caramel-sundae.jpg" },
+    { "id": "s2", "category": "sundaes", "name": "Chocolate Sundae", "price": 350, "description": "Rich chocolate fudge meets premium soft serve", "popular": true, "image": "/assets/products/chocolate-sundae.jpg" },
+    { "id": "s3", "category": "sundaes", "name": "Strawberry Sundae", "price": 350, "description": "Sweet strawberry coulis cascading over creamy soft serve", "popular": false, "image": "/assets/products/strawberry-sundae.jpg" }
   ]
 }
