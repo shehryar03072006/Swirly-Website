@@ -52,9 +52,14 @@ export function Navbar() {
     >
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex items-center justify-between">
-          <Link href="/" onClick={() => scrollTo('#home')} className="flex items-center gap-2 z-50 relative cursor-pointer">
-            <img src="/assets/logo.png" alt="Swirly Logo" className="h-10 w-10 object-contain drop-shadow-md" />
-            <span className="font-display font-bold text-2xl text-foreground tracking-tight">Swirly</span>
+          <Link href="/" onClick={() => scrollTo('#home')} className="flex items-center gap-2.5 z-50 relative cursor-pointer group">
+            <div className="relative w-11 h-11 rounded-xl bg-gradient-to-br from-primary/15 to-secondary/15 flex items-center justify-center shadow-sm ring-1 ring-primary/10 group-hover:shadow-md group-hover:scale-105 transition-all duration-300">
+              <img src="/assets/logo.png" alt="Swirly Logo" className="h-8 w-8 object-contain drop-shadow-sm" />
+            </div>
+            <div className="flex flex-col leading-tight">
+              <span className="font-display font-black text-xl bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent tracking-tight">Swirly</span>
+              <span className="text-[9px] text-muted-foreground font-semibold tracking-[0.2em] uppercase -mt-0.5">Ice Cream</span>
+            </div>
           </Link>
 
           {/* Desktop Nav */}

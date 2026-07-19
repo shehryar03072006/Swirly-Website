@@ -31,8 +31,8 @@ export function Contact() {
                 <div>
                   <h4 className="font-bold text-lg">Location</h4>
                   <p className="text-muted-foreground mt-1">
-                    123 Dessert Boulevard, Phase 4<br />
-                    Lahore, Pakistan
+                    Kamra Rd, opp. Total Pump<br />
+                    Attock, Pakistan
                   </p>
                 </div>
               </div>
@@ -43,9 +43,10 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg">Business Hours</h4>
-                  <p className="text-muted-foreground mt-1">
-                    Mon–Sun: 12:00 PM – 11:00 PM
-                  </p>
+                  <div className="text-muted-foreground mt-1 space-y-0.5">
+                    <p>Sun – Thu &amp; Sat: 3:00 PM – 1:00 AM</p>
+                    <p className="text-primary font-medium">Friday: 4:00 PM – 1:00 AM</p>
+                  </div>
                 </div>
               </div>
 
@@ -97,15 +98,13 @@ export function Contact() {
             transition={{ duration: 0.8 }}
             className="bg-muted/50 rounded-3xl overflow-hidden border border-border shadow-inner min-h-[400px] flex items-center justify-center relative"
           >
-            {/* TODO: replace with Google Maps embed URL */}
-            <div className="text-center p-8">
-              <MapPin className="w-12 h-12 text-muted-foreground/50 mx-auto mb-4" />
-              <p className="text-muted-foreground font-medium">Interactive Map Integration</p>
-              <p className="text-sm text-muted-foreground/70">123 Dessert Boulevard, Lahore</p>
-            </div>
-            
-            {/* Visual placeholder for map */}
-            <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 pointer-events-none" />
+            <iframe
+              title="Swirly Location"
+              src="https://maps.google.com/maps?q=Kamra+Road,+Attock,+Punjab,+Pakistan&output=embed&z=15"
+              className="absolute inset-0 w-full h-full border-0"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
           </motion.div>
         </div>
       </div>

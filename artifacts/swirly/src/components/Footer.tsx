@@ -23,9 +23,14 @@ export function Footer() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="md:col-span-2">
-            <div className="flex items-center gap-2 mb-6">
-              <img src="/assets/logo.png" alt="Swirly Logo" className="h-10 w-10 object-contain drop-shadow-sm" />
-              <span className="font-display font-bold text-2xl text-foreground tracking-tight">Swirly</span>
+            <div className="flex items-center gap-3 mb-6">
+              <div className="relative w-14 h-14 rounded-2xl bg-gradient-to-br from-primary/10 to-secondary/10 flex items-center justify-center shadow-md ring-1 ring-primary/10">
+                <img src="/assets/logo.png" alt="Swirly Logo" className="h-10 w-10 object-contain drop-shadow-md" />
+              </div>
+              <div className="flex flex-col leading-tight">
+                <span className="font-display font-black text-2xl bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent tracking-tight">Swirly</span>
+                <span className="text-xs text-muted-foreground font-medium tracking-widest uppercase">Ice Cream</span>
+              </div>
             </div>
             <p className="text-muted-foreground max-w-sm mb-6">
               Premium soft serve crafted with love. Experience happiness in every swirl at our modern dessert boutique.
@@ -58,14 +63,14 @@ export function Footer() {
 
           <div>
             <h4 className="font-bold font-display text-lg mb-6 text-foreground">Opening Hours</h4>
-            <ul className="space-y-4 text-muted-foreground">
-              <li className="flex justify-between">
-                <span>Mon - Thu</span>
-                <span>12:00 PM - 11:00 PM</span>
+            <ul className="space-y-3 text-muted-foreground text-sm">
+              <li className="flex justify-between gap-4">
+                <span>Sun – Thu &amp; Sat</span>
+                <span className="tabular-nums">3:00 PM – 1:00 AM</span>
               </li>
-              <li className="flex justify-between text-primary font-medium">
-                <span>Fri - Sun</span>
-                <span>12:00 PM - 12:00 AM</span>
+              <li className="flex justify-between gap-4 text-primary font-semibold">
+                <span>Friday</span>
+                <span className="tabular-nums">4:00 PM – 1:00 AM</span>
               </li>
             </ul>
           </div>
